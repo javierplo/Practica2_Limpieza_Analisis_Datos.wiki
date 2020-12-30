@@ -12,7 +12,7 @@ Ficheros:
 
   Código R de la práctica
     
-- **spwrap_2020_08.csv  **
+- **spwrap_2020_08.csv** 
 
   Fichero con los datos iniciales
 
