@@ -19,3 +19,5 @@ Ficheros:
 - **spwrap_2020_08_data_clean**
 
   Fichero con los datos procesados
+
+- **Otros ficheros relacionados con un primer intento de analizar datos sobre violencia de género.**
