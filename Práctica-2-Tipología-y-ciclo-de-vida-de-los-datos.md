@@ -13,7 +13,7 @@ Ficheros:
   
   Documentación resolución práctica en formato pdf   
 
-- **PRAC2_Limpieza_Analisis_Datos - Sales.rmd**
+- **/Code/PRAC2_Limpieza_Analisis_Datos - Sales.rmd**
 
   Código R de la práctica
     
