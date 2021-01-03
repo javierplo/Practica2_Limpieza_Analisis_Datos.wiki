@@ -4,6 +4,11 @@ Componentes del grupo:
 
 Ficheros:
 
+
+- **README2.txt**
+
+  Explicación breve del contenido.
+
 - **PRAC2_Limpieza_Analisis_Datos---Sales.pdf**
   
   Documentación resolución práctica en formato pdf   
